@@ -1,0 +1,13 @@
+Date,Department,Total_Beds,Occupied_Beds,Total_Doctors,Available_Doctors,Total_Ventilators,Used_Ventilators,Patient_Admissions,Patient_Discharges
+2025-01-01,ICU,50,45,20,15,30,25,40,35
+2025-01-01,General Ward,200,150,50,40,0,0,120,100
+2025-01-01,Emergency,80,70,25,20,10,8,90,85
+2025-01-01,Surgery,100,80,30,25,5,4,50,45
+2025-01-02,ICU,50,48,20,14,30,28,42,38
+2025-01-02,General Ward,200,160,50,35,0,0,130,110
+2025-01-02,Emergency,80,75,25,18,10,9,95,90
+2025-01-02,Surgery,100,85,30,26,5,5,55,50
+2025-01-03,ICU,50,46,20,16,30,27,38,40
+2025-01-03,General Ward,200,170,50,38,0,0,140,115
+2025-01-03,Emergency,80,72,25,22,10,7,88,80
+2025-01-03,Surgery,100,82,30,27,5,3,52,48
